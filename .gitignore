@@ -1,0 +1,4 @@
+node_modules/
+def
+*.sqlite
+.env
